@@ -12,7 +12,7 @@ O diagrama apresenta o fluxo lógico da solução, incluindo coleta, execução 
 
 ## Dashboard em produção
 
-As imagens mostram o painel em uso em 18 de novembro de 2026. Os recortes preservam os indicadores e controles da interface. Informações individuais de candidatura e detalhes operacionais foram ocultados.
+As capturas de visão geral e filtros são de 18 de novembro de 2026. O diagnóstico por coletor foi capturado em 8 de dezembro de 2026. Os recortes mostram os controles do painel e preservam a privacidade das candidaturas.
 
 ### Visão geral
 
@@ -28,7 +28,7 @@ A captura de 18 de novembro mostra a triagem por score. Desde a v0.34.84, o pain
 
 ### Acompanhamento das coletas
 
-O histórico mostra duração, resultados e volumes. O painel atual também permite disparar coletas manualmente, acompanhar o resultado e consultar saúde e valor das fontes por período.
+O diagnóstico mostra o último resultado, o último sucesso e os volumes antes e depois dos filtros. Na captura, o HTTP 404 é um registro histórico da antiga integração da Thoughtworks com a Greenhouse. A v0.34.94 migrou a coleta para o portal oficial e validou uma consulta sem vagas no Brasil. O histórico também registra duração e resultado das execuções, e o painel permite disparar uma coleta manual.
 
 ### Recursos adicionados ao painel
 
@@ -37,7 +37,7 @@ O histórico mostra duração, resultados e volumes. O painel atual também perm
 - **Revisão:** detalhes com trechos de requisitos comparados ao perfil configurado, sinais de disponibilidade do anúncio e revisão reversível de duplicatas.
 - **Preparação:** perfis revisados e currículos salvos com versões por vaga e exportação em PDF. A geração integrada com IA está pausada em produção desde a v0.34.71.
 
-![Histórico de coletas com duração, contagens e resultados de execução](docs/assets/historico-coletas.jpg)
+![Diagnóstico por coletor com falha histórica, último sucesso e volume antes e depois dos filtros](docs/assets/historico-coletas.jpg)
 
 ## O problema
 
@@ -75,9 +75,10 @@ Desenhei e implementei o Job Hunter como projeto pessoal. Separei a coleta em lo
 
 ## Evidências de operação
 
+Na v0.34.81, o smoke test encontrou uma divergência entre a versão esperada pelo pipeline e a reportada pela API em `/health`. Isso acionou o rollback do Job e da API. A v0.34.82 alinhou a versão reportada à do pacote e passou nas duas verificações.
+
 | Evidência | O que foi observado |
 |---|---|
-| **Recuperação de deploy** | Na v0.34.81, o smoke test da API rejeitou a divergência entre a versão esperada e a reportada por `/health`. O pipeline executou o rollback. A v0.34.82 alinhou as versões e passou nos smoke tests do Job e da API. |
 | **Segredos em runtime** | Após a migração da Doc9 para o Secret Manager, uma execução da v0.34.82 coletou 8 vagas da Doc9 e 3 da nova fonte InHire/Zallpy. Ambas concluíram com sucesso. |
 | **Falha parcial de coleta** | Uma execução da v0.34.84 processou 169 vagas, com 2 novas, 167 atualizadas, 1 erro de fonte e 1 aviso. O resumo manteve as ocorrências visíveis junto às contagens. |
 
@@ -108,7 +109,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-A documentação cobre o projeto até a **v0.34.96**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. As capturas registram a interface de 18 de novembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+A documentação cobre o projeto até a **v0.34.96**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 
