@@ -6,7 +6,7 @@
 2. O Job consulta as fontes configuradas e transforma os registros para um modelo comum.
 3. A aplicação tenta identificar vagas repetidas e atualizações, aplica critérios de relevância e persiste o estado no Firestore.
 4. O Job envia notificações para que a pessoa revise os resultados.
-5. A API e o painel leem os dados persistidos para consulta.
+5. A API e o painel autenticado consultam vagas e histórico, registram ações de acompanhamento e podem solicitar uma coleta manual com controle de concorrência e reenvio.
 
 A falha ou indisponibilidade de uma fonte não deve ser confundida com uma execução sem vagas. O tratamento operacional precisa preservar esse contexto e tornar a falha visível.
 
@@ -21,9 +21,9 @@ A aplicação separa o fluxo de negócio do banco por meio de um contrato de rep
 | Fontes de vagas | Fornecer anúncios conforme disponibilidade e formato de cada plataforma |
 | Cloud Scheduler | Iniciar a execução agendada |
 | Cloud Run Job | Coleta, normalização, deduplicação, classificação e notificações |
-| Firestore | Persistir anúncios e estado de processamento |
-| API e painel | Consultar vagas armazenadas |
-| Telegram e e-mail | Entregar alertas para revisão humana |
+| Firestore | Persistir anúncios, histórico de execução e acompanhamento |
+| API e painel | Triagem, candidaturas, revisão de duplicatas e acompanhamento das coletas |
+| Telegram | Entregar alertas para revisão humana |
 
 ## Limites e dependências
 
@@ -40,6 +40,6 @@ flowchart TD
     S["Fontes de vagas"] --> R["Cloud Run Job"]
     C["Cloud Scheduler"] --> R
     R <--> F["Firestore"]
-    R --> N["Telegram / e-mail"]
+    R --> N["Telegram"]
     P["API / painel"] <--> F
 ```
