@@ -13,6 +13,17 @@ Os valores abaixo vêm de uma avaliação offline exploratória registrada em ou
 
 Essa amostra é pequena e pode não representar vagas novas, diferentes fontes, idiomas ou alterações futuras nos anúncios. Não use esses números como promessa de precisão.
 
+## Validação operacional e funcional
+
+| Entrega | Evidência registrada |
+|---|---|
+| Triagem e candidaturas | Validações funcionais em produção registradas para edição em lote, próxima ação, buscas salvas, comparação, filtros, pretensão salarial e o fluxo de abas. A seleção de toda a página foi incluída na v0.34.93. |
+| Ranking | Dois anúncios revistos em produção passaram de 64 para 76 e de 63 para 96 após ajustes de critérios nas versões 0.34.88 a 0.34.90. São regressões pontuais, com os anúncios omitidos por privacidade. |
+| Coletores | A v0.34.92 confirmou a coleta da Recrut.AI. As v0.34.94 a v0.34.96 confirmaram a nova rota da Thoughtworks, o reconhecimento da busca vazia da Cognizant e a distinção dos limites da Sólides. |
+| Preparação de currículo | A edição manual e a exportação em PDF foram validadas. A geração integrada de currículo e entrevista está pausada em produção desde a v0.34.71. |
+
+Os smoke tests do Job e da API verificam o deploy. As validações funcionais e os diagnósticos de coletores verificam comportamentos específicos.
+
 ## Como avaliar
 
 1. Fixar um conjunto de casos e registrar os critérios antes de testar.
