@@ -19,6 +19,9 @@ Este repositório é público e foi separado do projeto de produção. Ele cont�
 - Revisar mudanças de infraestrutura e dependências antes de promover uma imagem.
 - O pipeline publica a imagem por digest e executa smoke tests do Job e da API. O painel de produção exige autenticação via IAP.
 
+- O acompanhamento, os perfis e os documentos de preparação são protegidos pelo painel autenticado. O PDF original do perfil é processado temporariamente. As versões são salvas após revisão.
+- A integração opcional de geração exige consentimento explícito, reserva de orçamento e controle transacional para evitar reenvio. A geração integrada de currículo e entrevista está pausada em produção.
+
 ## Divulgação
 
 Antes de publicar novos screenshots, logs ou exemplos, remover tokens, e-mails, IDs de recursos, URLs de administração e dados identificáveis. Use apenas dados fictícios ou evidências sanitizadas.
