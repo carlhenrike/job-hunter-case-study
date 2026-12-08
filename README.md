@@ -12,7 +12,7 @@ O diagrama apresenta o fluxo lógico da solução, incluindo coleta, execução 
 
 ## Dashboard em produção
 
-As capturas de visão geral e filtros são de 18 de novembro de 2026. O diagnóstico por coletor foi capturado em 8 de dezembro de 2026. Os recortes mostram os controles do painel e preservam a privacidade das candidaturas.
+A captura de visão geral é de 18 de novembro de 2026. A comparação de vagas e o diagnóstico por coletor foram capturados em 8 de dezembro de 2026. Os recortes mostram os controles do painel e preservam a privacidade das candidaturas.
 
 ### Visão geral
 
@@ -20,11 +20,11 @@ Os indicadores resumem a base de vagas, as faixas de aderência e as oportunidad
 
 ![Visão geral com total de vagas, faixas de score e país não confirmado](docs/assets/visao-geral.jpg)
 
-### Filtros e classificação
+### Comparação e classificação
 
-A captura de 18 de novembro mostra a triagem por score. Desde a v0.34.84, o painel também filtra por data de descoberta, coletor e modalidade, ordena por recência ou aderência e guarda essas combinações em buscas salvas.
+O painel compara até três oportunidades lado a lado. O exemplo mostra duas vagas remotas com notas de 91 e 93, a faixa disponível e o acesso aos requisitos. Os títulos, empresas, localidades específicas e status foram ocultados. Desde a v0.34.84, o painel também filtra por data de descoberta, coletor e modalidade, ordena por recência ou aderência e guarda essas combinações em buscas salvas.
 
-![Busca, filtro de score mínimo de 70 e cartões de vagas ordenados por aderência](docs/assets/filtros-classificacao.jpg)
+![Comparação anonimizada de duas vagas remotas por aderência, faixa e requisitos](docs/assets/filtros-classificacao.jpg)
 
 ### Acompanhamento das coletas
 
