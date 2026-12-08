@@ -8,10 +8,10 @@ Este guia mostra a organização real do projeto privado e trechos representativ
 src/job_hunter/
 ├── collectors/          # adaptadores de coleta por fonte
 ├── notifications/       # canais de notificação
-├── api.py               # API HTTP e endpoints de consulta
+├── api.py               # API HTTP, acompanhamento e disparo manual
 ├── cli.py               # comandos e coordenação das execuções
 ├── config.py            # leitura e validação da configuração local
-├── dashboard.py         # interface de consulta
+├── dashboard.py         # triagem, candidaturas e coletas
 ├── filter_evaluation.py # avaliação offline do filtro
 ├── job_quality.py       # canonicalização e deduplicação entre fontes
 ├── models.py            # modelos Job e ScoreResult

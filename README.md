@@ -28,7 +28,14 @@ A captura de 18 de novembro mostra a triagem por score. Desde a v0.34.84, o pain
 
 ### Acompanhamento das coletas
 
-O histórico mostra a duração da última coleta, falhas por fonte e o resultado das execuções recentes, com contagens de vagas processadas, novas e notificadas.
+O histórico mostra duração, resultados e volumes. O painel atual também permite disparar coletas manualmente, acompanhar o resultado e consultar saúde e valor das fontes por período.
+
+### Recursos adicionados ao painel
+
+- **Oportunidades:** abas Novas, Salvas e Descartadas, grupos recolhíveis para Brasil confirmado e país a confirmar, buscas salvas e comparação de até três vagas. A edição em lote permite selecionar a página atual e desfazer o último lote da sessão, preservando edições posteriores.
+- **Candidaturas:** separação entre processos em andamento e recusados, histórico de status, próxima ação com prazo e registro de pretensão como valor ou faixa em CLT mensal, PJ mensal ou PJ por hora. Vagas manuais podem ser cadastradas e editadas com recálculo de aderência e preservação do histórico.
+- **Revisão:** detalhes com trechos de requisitos comparados ao perfil configurado, sinais de disponibilidade do anúncio e revisão reversível de duplicatas.
+- **Preparação:** perfis revisados e currículos salvos com versões por vaga e exportação em PDF. A geração integrada com IA está pausada em produção desde a v0.34.71.
 
 ![Histórico de coletas com duração, contagens e resultados de execução](docs/assets/historico-coletas.jpg)
 
@@ -45,7 +52,7 @@ flowchart TD
     S["Fontes de vagas"] --> J["Cloud Run Job<br/>coleta, normalização e classificação"]
     C["Cloud Scheduler"] --> J
     J <--> D["Firestore<br/>vagas e estado de processamento"]
-    J --> N["Telegram e e-mail<br/>notificações"]
+    J --> N["Telegram<br/>resumo de novidades"]
     A["API e painel"] <--> D
 ```
 
@@ -56,7 +63,7 @@ O desenho é uma visão funcional. A disponibilidade e o formato de cada fonte e
 - Execução agendada de workloads Python em contêiner no Google Cloud.
 - Persistência por uma camada de repositório: SQLite para execução local e testes, Firestore para a execução em nuvem.
 - Integração de notificações e uma API/painel para consulta.
-- Normalização, deduplicação e pontuação orientada ao perfil de infraestrutura, Cloud, DevOps e SRE.
+- Normalização, deduplicação e pontuação explicável para infraestrutura, Cloud, DevOps, SRE e DevSecOps, com distinção entre requisitos técnicos e menções em seções de benefícios.
 - Decisões de integração documentadas para fontes como Solides e Recrutei, considerando acesso real do runtime.
 - Uso de testes, análise estática, auditoria de dependências e pipeline de contêiner.
 - Separação por módulos para coletores, regras de negócio, persistência, API, painel e notificações.
@@ -73,6 +80,10 @@ Desenhei e implementei o Job Hunter como projeto pessoal. Separei a coleta em lo
 | **Recuperação de deploy** | Na v0.34.81, o smoke test da API rejeitou a divergência entre a versão esperada e a reportada por `/health`. O pipeline executou o rollback. A v0.34.82 alinhou as versões e passou nos smoke tests do Job e da API. |
 | **Segredos em runtime** | Após a migração da Doc9 para o Secret Manager, uma execução da v0.34.82 coletou 8 vagas da Doc9 e 3 da nova fonte InHire/Zallpy. Ambas concluíram com sucesso. |
 | **Falha parcial de coleta** | Uma execução da v0.34.84 processou 169 vagas, com 2 novas, 167 atualizadas, 1 erro de fonte e 1 aviso. O resumo manteve as ocorrências visíveis junto às contagens. |
+
+| **Recrut.AI** | A v0.34.92 coletou 7 vagas antes dos filtros globais, com sucesso e sem avisos da fonte. |
+| **Thoughtworks e Cognizant** | Na v0.34.94, a Thoughtworks retornou uma listagem válida com zero vagas no Brasil. Na v0.34.95, a busca sem resultados por DevSecOps na Cognizant deixou de gerar aviso de listagem inválida. |
+| **Limite da Sólides** | Na v0.34.96, a busca DevOps retornou 100 vagas ao coletor e 12 passaram pelos filtros. O diagnóstico registrou 5 vagas lidas e omitidas pelo limite, com zero páginas restantes. |
 
 Os números descrevem execuções específicas. [Relato técnico do rollback](docs/technical-decisions.md#imagem-imutável-smoke-test-e-rollback).
 
@@ -97,7 +108,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-O projeto continua sendo revisado. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+A documentação cobre o projeto até a **v0.34.96**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. As capturas registram a interface de 18 de novembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 

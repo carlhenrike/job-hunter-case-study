@@ -14,15 +14,25 @@ O Firestore oferece persistência gerenciada e integra-se ao runtime no Google C
 
 ## Notificações com revisão humana
 
-Telegram e e-mail reduzem o tempo entre encontrar uma vaga e tomar conhecimento dela. A notificação é uma fila de atenção, não uma candidatura automática.
+O Telegram agrupa as novas vagas relevantes, destaca pendências de confirmação de país e direciona a revisão ao painel. A notificação é uma fila de atenção, não uma candidatura automática.
 
-**Trade-off:** tokens e credenciais OAuth devem ficar em armazenamento de segredos; erros na entrega precisam ser observáveis e recuperáveis.
+**Trade-off:** os tokens devem ficar em armazenamento de segredos; erros na entrega precisam ser observáveis e recuperáveis.
 
 ## Classificação híbrida
 
 Regras explícitas dão um baseline previsível. A classificação assistida por IA foi avaliada como experimento para interpretar textos variados e evidências do anúncio.
 
 **Trade-off:** respostas plausíveis ainda podem ser inválidas, e a concordância em uma amostra pequena não demonstra precisão real. Por isso, a avaliação inclui estrutura da resposta, evidências e comparação humana; os testes offline não alteram automaticamente o filtro de produção.
+
+## Triagem, histórico e disponibilidade
+
+A chave por fonte e os sinais da normalização ajudam a encontrar anúncios repetidos. A revisão humana pode escolher o anúncio principal e desfazer vínculos, preservando os registros e históricos. Sinais de disponibilidade ajudam a identificar vagas possivelmente encerradas. Acompanhamentos existentes são preservados.
+
+O ranking dá peso a cargos e tecnologias no contexto da descrição. DevSecOps entrou nas consultas, no filtro de títulos e na pontuação. A revisão seguinte ampliou o reconhecimento de Analista Cloud DevOps, Jenkins, GitHub Actions, Bash e variantes de on-premises. Termos de tecnologia em seções reconhecidas como benefícios ficam fora da pontuação. Empates consideram a pontuação explicada antes do teto e a quantidade de tecnologias reconhecidas.
+
+## Disparo manual de coleta
+
+A API usa uma identidade com permissões restritas para executar e consultar o Job configurado. Uma reserva distribuída e um registro idempotente limitam reenvios concorrentes. Resultados incertos bloqueiam a repetição pela interface. O Scheduler continua como ponto de entrada independente.
 
 ## CI/CD com federação de identidade
 
