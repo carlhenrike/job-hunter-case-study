@@ -52,7 +52,7 @@ flowchart TD
     S["Fontes de vagas"] --> J["Cloud Run Job<br/>coleta, normalização e classificação"]
     C["Cloud Scheduler"] --> J
     J <--> D["Firestore<br/>vagas e estado de processamento"]
-    J --> N["Telegram<br/>resumo de novidades"]
+    J --> N["Telegram<br/>novidades e anúncios ausentes"]
     A["API e painel"] <--> D
 ```
 
@@ -86,6 +86,8 @@ Na v0.34.81, o smoke test encontrou uma divergência entre a versão esperada pe
 | **Thoughtworks e Cognizant** | Na v0.34.94, a Thoughtworks retornou uma listagem válida com zero vagas no Brasil. Na v0.34.95, a busca sem resultados por DevSecOps na Cognizant deixou de gerar aviso de listagem inválida. |
 | **Limite da Sólides** | Na v0.34.96, a busca DevOps retornou 100 vagas ao coletor e 12 passaram pelos filtros. O diagnóstico registrou 5 vagas lidas e omitidas pelo limite, com zero páginas restantes. |
 
+Desde a v0.34.97, o Telegram avisa na primeira ausência registrada por uma consulta válida de um anúncio com candidatura em andamento. Se o anúncio reaparecer, uma nova ausência pode gerar outro aviso. O deploy e os smoke tests passaram. A primeira entrega desse alerta em produção ainda aguarda confirmação.
+
 Os números descrevem execuções específicas. [Relato técnico do rollback](docs/technical-decisions.md#imagem-imutável-smoke-test-e-rollback).
 
 ## Resultados e limites da avaliação
@@ -109,7 +111,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-A documentação cobre o projeto até a **v0.34.96**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+A documentação cobre o projeto até a **v0.34.97**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 
