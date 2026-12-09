@@ -33,7 +33,7 @@ O diagnóstico mostra o último resultado, o último sucesso e os volumes antes 
 ### Recursos adicionados ao painel
 
 - **Oportunidades:** abas Novas, Salvas e Descartadas, grupos recolhíveis para Brasil confirmado e país a confirmar, buscas salvas e comparação de até três vagas. A edição em lote permite selecionar a página atual e desfazer o último lote da sessão, preservando edições posteriores.
-- **Candidaturas:** separação entre processos em andamento e recusados, histórico de status, próxima ação com prazo e registro de pretensão como valor ou faixa em CLT mensal, PJ mensal ou PJ por hora. Vagas manuais podem ser cadastradas e editadas com recálculo de aderência e preservação do histórico.
+- **Candidaturas:** separação entre processos em andamento e recusados, histórico de status, próxima ação com prazo e registro de pretensão como valor ou faixa em CLT mensal, PJ mensal ou PJ por hora. Quatro cards exibem os totais por status atual (Candidatado, Entrevista, Proposta e Recusado pela empresa), incluindo cadastros manuais e vagas de ambas as classificações de país. Vagas manuais podem ser cadastradas e editadas com recálculo de aderência e preservação do histórico.
 - **Revisão:** detalhes com trechos de requisitos comparados ao perfil configurado, sinais de disponibilidade do anúncio e revisão reversível de duplicatas.
 - **Preparação:** perfis revisados e currículos salvos com versões por vaga e exportação em PDF. A geração integrada com IA está pausada em produção desde a v0.34.71.
 
@@ -111,7 +111,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-A documentação cobre o projeto até a **v0.34.97**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+A documentação cobre o projeto até a **v0.34.98**, incluindo as validações de coleta registradas em 6 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 
