@@ -99,6 +99,8 @@ Em um experimento offline exploratório com 20 casos, o baseline de regras class
 
 Esses números descrevem um conjunto pequeno de teste, não uma métrica de precisão representativa. A classificação por IA não foi promovida para substituir o filtro de produção. Os casos e dados de avaliação não são publicados.
 
+Na v0.34.101, uma vaga sintética de DevOps passou de 66 para 83 pontos ao reconhecer o peso integral de quatro competências práticas listadas como diferenciais. A comparação entre as duas seções do anúncio passou a fazer parte dos [testes de qualidade do ranking](docs/quality-and-validation.md#peso-das-competências-na-v034101).
+
 ## Decisões e controles
 
 - **Execução:** Cloud Run Jobs para tarefas em lote; Scheduler para disparo programado.
@@ -114,7 +116,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-As evidências de produção cobrem até a **v0.34.99**, com coletas registradas até 13 de dezembro de 2026. Para a **v0.34.100**, o estudo documenta testes locais de ranking. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+As evidências de produção cobrem até a **v0.34.99**, com coletas registradas até 13 de dezembro de 2026. Para as versões **0.34.100 e 0.34.101**, o estudo documenta testes locais de ranking. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 

@@ -37,6 +37,19 @@ Estes testes locais usam exemplos sintéticos. A comparação mantém os demais 
 
 O ranking e o painel compartilham a classificação do contexto do idioma. O reconhecimento depende dos cabeçalhos e do texto disponível. A elegibilidade é testada sem envio de mensagens reais.
 
+### Peso das competências na v0.34.101
+
+No modelo anterior, uma lista inteira de tecnologias opcionais podia somar no máximo cinco pontos. A nova versão mantém o peso de cada competência com experiência prática nas duas seções, até o teto técnico de 40 pontos. Os testes comparam cada competência nas seções de requisitos e de diferenciais. Nomes equivalentes contam uma vez.
+
+| Cenário sintético de DevOps | v0.34.100 | v0.34.101 |
+|---|---:|---:|
+| Quatro ferramentas de nuvem e observabilidade como requisitos | 83 | 83 |
+| As mesmas quatro ferramentas como diferenciais | 66 | 83 |
+| As mesmas quatro ferramentas e inglês avançado opcionais | 66 | 83 |
+| Cinco ferramentas de nuvem, virtualização e monitoramento como diferenciais | 61 | 86 |
+
+O controle negativo mantém uma função de liderança em engenharia de dados abaixo do corte de 70, mesmo com ferramentas em comum. Os testes também distinguem automação e sustentação de atividades de desenvolvimento. A análise é textual e depende de como a empresa descreve as responsabilidades.
+
 ## Como avaliar
 
 1. Fixar um conjunto de casos e registrar os critérios antes de testar.
