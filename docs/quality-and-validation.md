@@ -33,15 +33,15 @@ Estes testes locais usam exemplos sintéticos. A comparação mantém os demais 
 | Especialidade da liderança | As tecnologias eram iguais nas duas vagas. O título fora do foco ficou com 60 pontos e o título alinhado com 96. A diferença corresponde aos bônus de cargo e liderança. |
 | Idioma opcional | A mesma vaga manteve 75 pontos sem menção ao idioma e com inglês avançado em diferenciais. Nos dois casos ela continuou elegível para alerta com corte de 70 pontos. |
 | Comunicação obrigatória | Ao exigir conversação, o exemplo de 75 pontos caiu para 50. Um teste separado confirmou que a regra de comunicação se aplica mesmo quando a nota final supera o corte. |
-| Ferramentas | O bônus conjunto das competências apenas opcionais tem limite próprio. O desconto depende de uma lacuna declarada e de um requisito obrigatório. Omissões no perfil não comprovam falta de experiência. |
+| Ferramentas | As competências práticas têm peso integral nos requisitos e nos diferenciais, com teto técnico total de 40 pontos. O desconto por lacuna depende de declaração explícita e de um requisito obrigatório. |
 
 O ranking e o painel compartilham a classificação do contexto do idioma. O reconhecimento depende dos cabeçalhos e do texto disponível. A elegibilidade é testada sem envio de mensagens reais.
 
-### Peso das competências na v0.34.101
+### Peso das competências
 
-No modelo anterior, uma lista inteira de tecnologias opcionais podia somar no máximo cinco pontos. A nova versão mantém o peso de cada competência com experiência prática nas duas seções, até o teto técnico de 40 pontos. Os testes comparam cada competência nas seções de requisitos e de diferenciais. Nomes equivalentes contam uma vez.
+A tabela compara dois momentos dos testes da v0.34.100. Na primeira etapa, uma lista de tecnologias opcionais podia somar no máximo cinco pontos. Na etapa final, a experiência prática preserva o peso de cada ferramenta nas duas seções do anúncio. Os testes comparam cada competência nas seções de requisitos e de diferenciais. Nomes equivalentes contam uma vez.
 
-| Cenário sintético de DevOps | v0.34.100 | v0.34.101 |
+| Cenário sintético de DevOps | Etapa inicial | Resultado consolidado |
 |---|---:|---:|
 | Quatro ferramentas de nuvem e observabilidade como requisitos | 83 | 83 |
 | As mesmas quatro ferramentas como diferenciais | 66 | 83 |
