@@ -24,6 +24,19 @@ Essa amostra é pequena e pode não representar vagas novas, diferentes fontes, 
 
 Os smoke tests do Job e da API verificam o deploy. As validações funcionais e os diagnósticos de coletores verificam comportamentos específicos.
 
+### Regressões de ranking da v0.34.100
+
+Estes testes locais usam exemplos sintéticos. A comparação mantém os demais atributos constantes e varia um critério por vez.
+
+| Critério | Resultado observado |
+|---|---|
+| Especialidade da liderança | As tecnologias eram iguais nas duas vagas. O título fora do foco ficou com 60 pontos e o título alinhado com 96. A diferença corresponde aos bônus de cargo e liderança. |
+| Idioma opcional | A mesma vaga manteve 75 pontos sem menção ao idioma e com inglês avançado em diferenciais. Nos dois casos ela continuou elegível para alerta com corte de 70 pontos. |
+| Comunicação obrigatória | Ao exigir conversação, o exemplo de 75 pontos caiu para 50. Um teste separado confirmou que a regra de comunicação se aplica mesmo quando a nota final supera o corte. |
+| Ferramentas | O bônus conjunto das competências apenas opcionais tem limite próprio. O desconto depende de uma lacuna declarada e de um requisito obrigatório. Omissões no perfil não comprovam falta de experiência. |
+
+O ranking e o painel compartilham a classificação do contexto do idioma. O reconhecimento depende dos cabeçalhos e do texto disponível. A elegibilidade é testada sem envio de mensagens reais.
+
 ## Como avaliar
 
 1. Fixar um conjunto de casos e registrar os critérios antes de testar.

@@ -93,6 +93,8 @@ Os números descrevem execuções específicas. [Relato técnico do rollback](do
 
 ## Resultados e limites da avaliação
 
+Na v0.34.100, um teste local com duas vagas sintéticas manteve as ferramentas e variou a especialidade da liderança. O cargo fora do foco recebeu 60 pontos e o cargo alinhado recebeu 96. Outro teste confirmou que inglês apenas desejável preserva a pontuação e a elegibilidade do alerta. Os [testes de regressão](docs/quality-and-validation.md) verificam casos específicos, sem estimar a precisão geral do ranking.
+
 Em um experimento offline exploratório com 20 casos, o baseline de regras classificou 14/20 casos como esperado. Uma versão inicial do prompt Gemini classificou 12/20. Uma iteração posterior, com prompt e perfil ajustados, produziu 15/20 respostas estruturalmente válidas; 11/20 também concordaram com a avaliação humana.
 
 Esses números descrevem um conjunto pequeno de teste, não uma métrica de precisão representativa. A classificação por IA não foi promovida para substituir o filtro de produção. Os casos e dados de avaliação não são publicados.
@@ -112,7 +114,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-A documentação cobre o projeto até a **v0.34.99**, incluindo as validações de coleta registradas até 13 de dezembro de 2026. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+As evidências de produção cobrem até a **v0.34.99**, com coletas registradas até 13 de dezembro de 2026. Para a **v0.34.100**, o estudo documenta testes locais de ranking. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
 
 ## Para candidaturas
 
