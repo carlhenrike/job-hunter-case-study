@@ -34,6 +34,12 @@ A simulação do recálculo encontrou 1.686 registros com diferenças na nota, n
 
 A investigação da queda revelou que um cabeçalho veio unido ao nome da primeira tecnologia da lista. Em teste local, separar os dois recuperou os cinco pontos perdidos. A simulação preservou o histórico. A correção ainda depende de validação em produção.
 
+### Testes antes da implantação da v0.34.101
+
+A correção de leitura dos cabeçalhos foi testada com 72 competências, sete cabeçalhos em português e três variações de capitalização. Em cada par, o segundo texto omitia o espaço entre o cabeçalho e a primeira competência. Nos 1.512 pares, a nota, os motivos, os alertas e as evidências das tecnologias permaneceram iguais. O teste mede a consistência diante desse problema de formatação. A precisão em anúncios reais ainda depende da revisão do conteúdo.
+
+O recálculo passou a contar todas as altas e quedas, as mudanças apenas nos motivos ou alertas e as notas que cruzaram a referência de 70 pontos. Um teste com 24 alterações colocou as quatro mudanças de nota depois dos 20 exemplos exibidos. O resumo contabilizou as quatro e a simulação preservou os registros originais. Essa referência ajuda a revisar a classificação. As regras de notificação também consideram a fonte e a exigência de comunicação em inglês.
+
 ### Regressões de ranking da v0.34.100
 
 Estes testes locais usam exemplos sintéticos. A comparação mantém os demais atributos constantes e varia um critério por vez.
