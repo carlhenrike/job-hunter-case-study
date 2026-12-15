@@ -40,6 +40,12 @@ Os testes do Job e da API passaram em 15 de dezembro de 2026. A coleta processou
 
 A simulação encontrou 1.686 registros com diferenças. A nota subiu em 817, caiu em 80 e permaneceu igual em 789 registros com mudanças apenas em motivos ou alertas. Na referência de 70 pontos, 47 passaram a atingir o corte e seis ficaram abaixo dele. A execução preservou o histórico. O log detalhou 20 exemplos, de modo que a revisão individual das seis quedas abaixo do corte segue pendente.
 
+### Validação em produção da v0.34.102
+
+A coleta processou 176 vagas, com dois avisos por limites de fonte e zero erros. O filtro passou a reconhecer cargos com especialidades entre parênteses.
+
+A simulação detalhou os 53 registros que cruzaram 70 pontos, com 47 altas e seis quedas. Nas seis quedas revisadas, os cargos eram de liderança fora da especialidade buscada e as tecnologias em comum conservaram seus pontos. A simulação preservou o histórico.
+
 ### Testes de regressão da v0.34.101
 
 A correção de leitura dos cabeçalhos foi testada com 72 competências, sete cabeçalhos em português e três variações de capitalização. Em cada par, o segundo texto omitia o espaço entre o cabeçalho e a primeira competência. Nos 1.512 pares, a nota, os motivos, os alertas e as evidências das tecnologias permaneceram iguais. O teste mede a consistência diante desse problema de formatação. A precisão em anúncios reais ainda depende da revisão do conteúdo.
