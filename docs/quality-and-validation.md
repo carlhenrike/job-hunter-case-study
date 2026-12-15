@@ -32,9 +32,15 @@ Um caso acompanhado no painel caiu de 96 para 65 pontos. A liderança era de out
 
 A simulação do recálculo encontrou 1.686 registros com diferenças na nota, nos motivos ou nos alertas. Entre os 20 exemplos exibidos, 11 notas subiram, oito permaneceram iguais e uma caiu. Esses exemplos seguem a ordem de leitura e não representam a distribuição de todas as mudanças.
 
-A investigação da queda revelou que um cabeçalho veio unido ao nome da primeira tecnologia da lista. Em teste local, separar os dois recuperou os cinco pontos perdidos. A simulação preservou o histórico. A correção ainda depende de validação em produção.
+A investigação da queda revelou que um cabeçalho veio unido ao nome da primeira tecnologia da lista. Em teste local, separar os dois recuperou os cinco pontos perdidos. A simulação preservou o histórico. A v0.34.101 incluiu a correção de formatação.
 
-### Testes antes da implantação da v0.34.101
+### Validação em produção da v0.34.101
+
+Os testes do Job e da API passaram em 15 de dezembro de 2026. A coleta processou 170 vagas, com duas novas e 168 atualizadas. Entre 115 consultas, 113 tiveram sucesso e duas geraram avisos de limite. Nenhuma consulta terminou com erro de fonte.
+
+A simulação encontrou 1.686 registros com diferenças. A nota subiu em 817, caiu em 80 e permaneceu igual em 789 registros com mudanças apenas em motivos ou alertas. Na referência de 70 pontos, 47 passaram a atingir o corte e seis ficaram abaixo dele. A execução preservou o histórico. O log detalhou 20 exemplos, de modo que a revisão individual das seis quedas abaixo do corte segue pendente.
+
+### Testes de regressão da v0.34.101
 
 A correção de leitura dos cabeçalhos foi testada com 72 competências, sete cabeçalhos em português e três variações de capitalização. Em cada par, o segundo texto omitia o espaço entre o cabeçalho e a primeira competência. Nos 1.512 pares, a nota, os motivos, os alertas e as evidências das tecnologias permaneceram iguais. O teste mede a consistência diante desse problema de formatação. A precisão em anúncios reais ainda depende da revisão do conteúdo.
 
