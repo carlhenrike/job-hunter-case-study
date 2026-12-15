@@ -81,17 +81,19 @@ Na v0.34.81, o smoke test encontrou uma divergência entre a versão esperada pe
 |---|---|
 | **Segredos em runtime** | Após a migração da Doc9 para o Secret Manager, uma execução da v0.34.82 coletou 8 vagas da Doc9 e 3 da nova fonte InHire/Zallpy. Ambas concluíram com sucesso. |
 | **Falha parcial de coleta** | Uma execução da v0.34.84 processou 169 vagas, com 2 novas, 167 atualizadas, 1 erro de fonte e 1 aviso. O resumo manteve as ocorrências visíveis junto às contagens. |
-
 | **Recrut.AI** | A v0.34.92 coletou 7 vagas antes dos filtros globais, com sucesso e sem avisos da fonte. |
 | **Thoughtworks e Cognizant** | Na v0.34.94, a Thoughtworks retornou uma listagem válida com zero vagas no Brasil. Na v0.34.95, a busca sem resultados por DevSecOps na Cognizant deixou de gerar aviso de listagem inválida. |
 | **Limite da Sólides** | Na v0.34.96, a busca DevOps retornou 100 vagas ao coletor e 12 passaram pelos filtros. O diagnóstico registrou 5 vagas lidas e omitidas pelo limite, com zero páginas restantes. |
 | **Novas fontes InHire** | Na v0.34.99, Frete retornou 3 vagas e Iventis retornou 1. Ambas as fontes responderam com sucesso na validação em produção. |
+| **Coleta da v0.34.100** | O Job e a API passaram nos testes de implantação. De 169 vagas processadas, uma era nova e 168 foram atualizadas. A coleta registrou três avisos e nenhum erro de fonte. |
 
 Desde a v0.34.97, o Telegram avisa na primeira ausência registrada por uma consulta válida de um anúncio com candidatura em andamento. Se o anúncio reaparecer, uma nova ausência pode gerar outro aviso. O deploy e os smoke tests passaram. A primeira entrega desse alerta em produção ainda aguarda confirmação.
 
 Os números descrevem execuções específicas. [Relato técnico do rollback](docs/technical-decisions.md#imagem-imutável-smoke-test-e-rollback).
 
 ## Resultados e limites da avaliação
+
+Em produção, uma vaga de liderança fora da especialidade buscada passou de 96 para 65 pontos. As ferramentas em comum ainda pontuaram. A mudança retirou os bônus de cargo e senioridade. Uma [simulação sobre o histórico](docs/quality-and-validation.md) revelou também uma perda indevida de pontos causada pela formatação do anúncio. O recálculo em massa ficou pendente de nova validação.
 
 Nos testes locais da v0.34.100, duas vagas sintéticas tinham as mesmas ferramentas e especialidades de liderança distintas. O cargo fora do foco recebeu 60 pontos e o cargo alinhado recebeu 96. Outro teste confirmou que inglês apenas desejável preserva a pontuação e a elegibilidade do alerta. Os [testes de regressão](docs/quality-and-validation.md) verificam casos específicos, sem estimar a precisão geral do ranking.
 
@@ -116,7 +118,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-As evidências de produção cobrem até a **v0.34.99**, com coletas registradas até 13 de dezembro de 2026. A **v0.34.100** reúne as duas etapas do ranking. Os resultados dessa versão foram medidos em testes locais. Os resultados acima são exploratórios, e itens de qualidade e operação seguem sujeitos a validação no ambiente privado. Este case não afirma disponibilidade, cobertura completa das fontes ou precisão garantida.
+As evidências de produção cobrem até a **v0.34.100**, com coleta registrada em 14 de dezembro de 2026. Os resultados refletem execuções e casos específicos. A cobertura das fontes e a precisão geral do ranking ainda precisam de avaliação contínua.
 
 ## Para candidaturas
 

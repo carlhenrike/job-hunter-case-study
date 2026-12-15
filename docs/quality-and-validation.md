@@ -24,6 +24,16 @@ Essa amostra é pequena e pode não representar vagas novas, diferentes fontes, 
 
 Os smoke tests do Job e da API verificam o deploy. As validações funcionais e os diagnósticos de coletores verificam comportamentos específicos.
 
+### Validação em produção da v0.34.100
+
+Os testes de implantação do Job e da API passaram. A coleta processou 169 vagas e registrou três avisos entre 115 consultas. Em uma fonte, três das seis buscas receberam HTTP 429. Em outra, duas consultas alcançaram o limite configurado. O total de oportunidades elegíveis que ficaram de fora permanece desconhecido.
+
+Um caso acompanhado no painel caiu de 96 para 65 pontos. A liderança era de outra especialidade. A reprodução local confirmou que o ranking preservou o peso das tecnologias compartilhadas e retirou os bônus de cargo e de senioridade.
+
+A simulação do recálculo encontrou 1.686 registros com diferenças na nota, nos motivos ou nos alertas. Entre os 20 exemplos exibidos, 11 notas subiram, oito permaneceram iguais e uma caiu. Esses exemplos seguem a ordem de leitura e não representam a distribuição de todas as mudanças.
+
+A investigação da queda revelou que um cabeçalho veio unido ao nome da primeira tecnologia da lista. Em teste local, separar os dois recuperou os cinco pontos perdidos. A simulação preservou o histórico. A correção ainda depende de validação em produção.
+
 ### Regressões de ranking da v0.34.100
 
 Estes testes locais usam exemplos sintéticos. A comparação mantém os demais atributos constantes e varia um critério por vez.
