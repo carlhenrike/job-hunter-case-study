@@ -46,6 +46,12 @@ A coleta processou 176 vagas, com dois avisos por limites de fonte e zero erros.
 
 A simulação detalhou os 53 registros que cruzaram 70 pontos, com 47 altas e seis quedas. Nas seis quedas revisadas, os cargos eram de liderança fora da especialidade buscada e as tecnologias em comum conservaram seus pontos. A simulação preservou o histórico.
 
+### Validação em produção da v0.34.103
+
+A coleta processou 177 vagas, com uma nova, 176 atualizadas, três avisos e nenhum erro de fonte. A nova fonte InHire processou uma vaga.
+
+Após revisar as quedas abaixo de 70 pontos, o recálculo em produção gravou 1.685 alterações. Os totais repetiram a simulação, com 817 altas, 80 quedas e 788 mudanças apenas nos motivos ou alertas. Os cruzamentos de 70 pontos permaneceram em 47 altas e seis quedas.
+
 ### Testes de regressão da v0.34.101
 
 A correção de leitura dos cabeçalhos foi testada com 72 competências, sete cabeçalhos em português e três variações de capitalização. Em cada par, o segundo texto omitia o espaço entre o cabeçalho e a primeira competência. Nos 1.512 pares, a nota, os motivos, os alertas e as evidências das tecnologias permaneceram iguais. O teste mede a consistência diante desse problema de formatação. A precisão em anúncios reais ainda depende da revisão do conteúdo.
