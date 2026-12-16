@@ -52,6 +52,8 @@ A coleta processou 183 vagas, todas atualizadas, com três avisos e nenhum erro 
 
 A simulação do histórico identificou 570 diferenças. Houve 300 altas, 18 quedas e 252 mudanças apenas nos motivos ou alertas. Nove notas atingiram o corte de 70 e oito ficaram abaixo. A revisão confirmou que as oito quedas apontavam para localidades estrangeiras ou para restrições explícitas de país. A simulação preservou o histórico.
 
+Após a revisão, o recálculo em produção gravou as 570 alterações. As contagens de altas, quedas e cruzamentos do corte repetiram as da simulação.
+
 ### Validação em produção da v0.34.104
 
 A coleta processou 183 vagas, com seis novas, 177 atualizadas, três avisos e nenhum erro de fonte. As novas fontes processaram quatro vagas no InHire e duas no Lever, ambas com sucesso. Os avisos vieram de uma busca parcial e de limites de resultados em outras fontes.
