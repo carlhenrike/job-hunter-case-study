@@ -118,7 +118,7 @@ Mais detalhes: [tour pela estrutura do código](docs/code-tour.md), [arquitetura
 
 Este repositório é um estudo de caso com trechos de código representativos e sanitizados. Ele não contém o código-fonte completo, credenciais, dados pessoais, banco de vagas ou arquivos de avaliação. Os trechos não formam uma demonstração executável. As capturas documentam a interface em uso. O diagrama apresenta a arquitetura funcional com base na documentação.
 
-As evidências de produção cobrem até a **v0.34.104**. Os resultados refletem execuções e casos específicos. A cobertura das fontes e a precisão geral do ranking ainda precisam de avaliação contínua.
+As evidências de produção cobrem até a **v0.34.105**. Os resultados refletem execuções e casos específicos. A cobertura das fontes e a precisão geral do ranking ainda precisam de avaliação contínua.
 
 ## Para candidaturas
 
