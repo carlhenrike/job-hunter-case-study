@@ -46,6 +46,10 @@ A coleta processou 176 vagas, com dois avisos por limites de fonte e zero erros.
 
 A simulação detalhou os 53 registros que cruzaram 70 pontos, com 47 altas e seis quedas. Nas seis quedas revisadas, os cargos eram de liderança fora da especialidade buscada e as tecnologias em comum conservaram seus pontos. A simulação preservou o histórico.
 
+### Validação em produção da v0.34.104
+
+A coleta processou 183 vagas, com seis novas, 177 atualizadas, três avisos e nenhum erro de fonte. As novas fontes processaram quatro vagas no InHire e duas no Lever, ambas com sucesso. Os avisos vieram de uma busca parcial e de limites de resultados em outras fontes.
+
 ### Validação em produção da v0.34.103
 
 A coleta processou 177 vagas, com uma nova, 176 atualizadas, três avisos e nenhum erro de fonte. A nova fonte InHire processou uma vaga.
