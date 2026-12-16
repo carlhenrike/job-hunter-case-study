@@ -46,6 +46,12 @@ A coleta processou 176 vagas, com dois avisos por limites de fonte e zero erros.
 
 A simulação detalhou os 53 registros que cruzaram 70 pontos, com 47 altas e seis quedas. Nas seis quedas revisadas, os cargos eram de liderança fora da especialidade buscada e as tecnologias em comum conservaram seus pontos. A simulação preservou o histórico.
 
+### Validação em produção da v0.34.105
+
+A coleta processou 183 vagas, todas atualizadas, com três avisos e nenhum erro de fonte. O ranking passou a reconhecer localidades brasileiras já aceitas na coleta. Duas vagas avaliadas no painel passaram de 50 para 80 e de 53 para 83, com as demais regras de pontuação preservadas.
+
+A simulação do histórico identificou 570 diferenças. Houve 300 altas, 18 quedas e 252 mudanças apenas nos motivos ou alertas. Nove notas atingiram o corte de 70 e oito ficaram abaixo. A revisão confirmou que as oito quedas apontavam para localidades estrangeiras ou para restrições explícitas de país. A simulação preservou o histórico.
+
 ### Validação em produção da v0.34.104
 
 A coleta processou 183 vagas, com seis novas, 177 atualizadas, três avisos e nenhum erro de fonte. As novas fontes processaram quatro vagas no InHire e duas no Lever, ambas com sucesso. Os avisos vieram de uma busca parcial e de limites de resultados em outras fontes.
